@@ -1,0 +1,126 @@
+/* =========================================================
+   Dinanti "Lux" theme: warm ivory, chocolate, champagne gold,
+   halo line ornaments, Playfair Display + Parisienne + Poppins.
+   Loaded LAST on every V4/V5 page so it re-skins all pages.
+   ========================================================= */
+:root {
+  --primary: #5B3326;        /* chocolate */
+  --primary-dark: #42231A;
+  --primary-soft: #EFE2D4;
+  --sage: #A9825A;           /* bronze replaces sage */
+  --sage-dark: #7A5638;
+  --sage-soft: #F1E7DA;
+  --bg: #F7F2EB;             /* ivory */
+  --bg-alt: #EFE7DC;
+  --surface: #FFFDF9;
+  --text: #3A241B;
+  --text-strong: #2B1810;
+  --muted: #84705F;
+  --gold: #C29A6A;
+  --gold-soft: #F4EADB;
+  --blush: #F1E6D9;
+  --blush-dark: #E6D5C2;
+  --line: #E7DBCB;
+  --champ: linear-gradient(135deg, #E8D2AE 0%, #C29A6A 45%, #9E7448 100%);
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-script: "Parisienne", "Brush Script MT", cursive;
+  --shadow-sm: 0 2px 10px rgba(66, 35, 26, .06);
+  --shadow: 0 12px 30px rgba(66, 35, 26, .09);
+  --shadow-lg: 0 24px 60px rgba(66, 35, 26, .16);
+}
+body { background: var(--bg); color: var(--text); font-family: var(--font-sans); }
+h1, h2 { font-weight: 700; letter-spacing: -.005em; color: var(--primary); }
+h3 { color: var(--text-strong); }
+.muted, p.lead, .lead-sm { color: var(--muted) !important; }
+
+/* script word, e.g. Perjalanan <span class="script">Dinanti</span> */
+.script { font-family: var(--font-script); font-weight: 400; font-style: normal; color: var(--primary); letter-spacing: 0; line-height: .9; font-size: 1.28em; }
+.small-word { font-family: var(--font-serif); font-size: .55em; font-weight: 600; vertical-align: .35em; margin: 0 .1em; }
+.accent, h1 em, h2 em { color: var(--gold) !important; }
+
+/* ---------- Chrome ---------- */
+.mockup-ribbon { background: var(--gold-soft); color: #7A5638; }
+.topbar { background: var(--primary-dark); color: #E9D9C4; }
+.topbar a[data-wa] { color: #E8D2AE !important; }
+.header { background: rgba(247, 242, 235, .94); }
+.nav > li > a { color: var(--text); font-weight: 500; }
+.nav > li > a:hover, .nav > li > a.active { color: var(--primary); background: var(--blush); }
+.mega .mi { background: var(--blush) !important; color: var(--primary) !important; }
+.logo-img { height: 50px; }
+
+/* ---------- Buttons: chocolate pills ---------- */
+.btn { border-radius: 999px; font-weight: 600; letter-spacing: .01em; }
+.btn-primary { background: linear-gradient(180deg, #6B3E2E, #4A271C); color: #FBF3E8; box-shadow: 0 8px 18px rgba(74, 39, 28, .25), inset 0 1px 0 rgba(255,255,255,.15); }
+.btn-primary:hover { background: linear-gradient(180deg, #5E3627, #3E2017); box-shadow: 0 12px 24px rgba(74, 39, 28, .3); }
+.btn-ghost { color: var(--primary); border: 1.5px solid #C9AE8C; background: rgba(255,255,255,.5); }
+.btn-ghost:hover { background: var(--blush); }
+.btn-light { background: #FBF3E8; color: var(--primary); }
+.btn-gold { background: var(--champ); color: #3B1F15; box-shadow: 0 8px 20px rgba(158, 116, 72, .3); }
+.btn-gold:hover { transform: translateY(-2px); filter: brightness(1.04); }
+.btn-wa { background: #25A55A; }
+
+/* ---------- Small parts ---------- */
+.eyebrow { background: transparent; color: var(--gold); border: 1px solid #DCC6A6; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 11.5px; padding: 6px 14px; }
+.eyebrow.sage { color: var(--sage-dark); background: transparent; border-color: #D8C2A4; }
+.pill, .pill.sage, .pill.gold { background: var(--blush); color: var(--primary); }
+.chip.active { background: var(--primary); border-color: var(--primary); }
+.card, .doc-card2, .review, .feat, .cf, .why { background: var(--surface); border-color: var(--line); }
+.section-alt { background: var(--bg-alt); }
+.dc-deg { color: var(--gold) !important; }
+.dc-body .days span.on { background: var(--primary); border-color: var(--primary); }
+.slot-chip b { color: var(--primary); }
+.stars, .rv-head .g { color: #C9A06B !important; }
+.check-list .ico, .check-list [data-ic] .ico, .tick-list i, .mini-list i { color: var(--gold) !important; }
+.spec-ic { border-color: #C9AE8C !important; color: var(--primary) !important; }
+.spec:hover .spec-ic { background: var(--primary) !important; color: #FBF3E8 !important; }
+.j-ic { color: var(--primary) !important; }
+input:focus, select:focus, textarea:focus { border-color: var(--gold) !important; box-shadow: 0 0 0 4px rgba(194, 154, 106, .18) !important; }
+
+/* ---------- Ornaments: concentric halo + dot texture ---------- */
+.orn { position: absolute; pointer-events: none; z-index: 0; user-select: none; }
+.orn-tr { top: -120px; right: -110px; width: 360px; opacity: .55; }
+.orn-tl { bottom: -150px; left: -130px; width: 340px; opacity: .4; }
+.dots-tex { position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: url("../img/ornament/dots.svg") repeat; opacity: .7;
+  -webkit-mask-image: radial-gradient(70% 80% at 15% 100%, #000, transparent 70%); mask-image: radial-gradient(70% 80% at 15% 100%, #000, transparent 70%); }
+.has-orn { position: relative; overflow: hidden; }
+.has-orn > .container { position: relative; z-index: 2; }
+
+/* Inner page heroes */
+.page-hero { background: var(--bg); border-bottom: 1px solid var(--line); }
+.page-hero::before { display: none; }
+.page-hero h1 { color: var(--primary); }
+
+/* thin champagne rule */
+.gold-rule { height: 1px; background: linear-gradient(90deg, transparent, #C9A06B, transparent); border: 0; margin: 0; }
+
+/* ---------- Footer: chocolate with a champagne top rule ---------- */
+.footer { position: relative; background: #3B1D13; color: #E3D3BF; border-top: 3px solid #C29A6A; overflow: hidden; }
+.footer::before { content: ""; position: absolute; right: -140px; top: -160px; width: 420px; height: 420px; background: url("../img/ornament/halo-cream.svg") center / contain no-repeat; opacity: .12; pointer-events: none; }
+.footer h4 { color: #E8D2AE; }
+.footer a:hover { color: #fff; }
+.footer .contact-line .ico, .cert .ico { color: #C9A06B !important; }
+.footer .logo-img { height: 64px; }
+.cert, .socials a { border-color: rgba(232, 210, 174, .25) !important; color: #E8D2AE; }
+.disclaimer, .footer-bottom { color: #B9A38C !important; border-color: rgba(232,210,174,.15) !important; }
+
+/* WhatsApp FAB: chocolate pill, green glyph */
+.fab-wa { background: linear-gradient(180deg, #6B3E2E, #4A271C); box-shadow: 0 14px 30px rgba(74, 39, 28, .35); }
+.fab-wa .ico { color: #58D68D; }
+.fab-wa .pulse { border-color: #C9A06B; }
+.bottom-bar { background: rgba(247, 242, 235, .97); }
+.bottom-bar .btn-wa { background: #25A55A; }
+
+/* Modal + misc */
+.modal-head { background: var(--blush); }
+.success .ok { background: var(--primary) !important; }
+.v2-cta-banner, .cta-banner { background: linear-gradient(135deg, #6B3E2E, #3B1D13) !important; }
+.loc-card { background: linear-gradient(135deg, #6B3E2E, #3B1D13) !important; box-shadow: 0 24px 50px rgba(59, 29, 19, .3) !important; }
+.area-chips i, .loc-addr i { color: #E8D2AE !important; }
+
+@media (max-width: 640px) {
+  .logo-img { height: 40px; }
+  .orn-tr { width: 220px; top: -80px; right: -90px; }
+  .orn-tl { display: none; }
+}
