@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator HPL, Masa Subur &amp; Kuis — Dinanti Klinik Utama</title>
+  <link rel="icon" type="image/png" href="assets/img/logo2/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/v2.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/fx.css">
+  <link rel="stylesheet" href="assets/css/lux.css">
+  <link rel="stylesheet" href="assets/css/v4.css">
+  <link rel="stylesheet" href="assets/css/v6.css">
+</head>
+<body data-page="edukasi" data-wa-context="default">
+  <div id="site-header"></div>
+
+  <section class="page-hero" data-sec="hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Beranda</a> / <a href="edukasi.html">Edukasi</a> / <span>Kalkulator &amp; Kuis</span></div>
+      <span class="eyebrow">Alat Bantu · Gratis</span>
+      <h1>Hitung sendiri, <span class="script">lalu konsultasi</span></h1>
+      <p class="lead">Tiga alat sederhana: perkiraan hari lahir untuk Bunda hamil, kalender masa subur, dan kuis skrining program hamil.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+        <a class="btn btn-primary btn-sm fx-magnet" href="#hpl"><i class="ico fa-solid fa-baby"></i> Kalkulator HPL</a>
+        <a class="btn btn-ghost btn-sm fx-magnet" href="#kalkulator"><i class="ico fa-regular fa-calendar"></i> Kalkulator Masa Subur</a>
+        <a class="btn btn-ghost btn-sm fx-magnet" href="#kuis"><i class="ico fa-solid fa-clipboard-question"></i> Kuis Skrining Promil</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kalkulator HPL -->
+  <section class="section-sm" id="hpl" style="scroll-margin-top:90px" data-sec="hpl">
+    <div class="container">
+      <div class="hpl-wrap">
+        <form class="tool-panel" id="hplForm" novalidate>
+          <span class="eyebrow">Untuk Bunda Hamil</span>
+          <h3 style="margin-top:12px">Kalkulator Hari Perkiraan Lahir (HPL)</h3>
+          <p class="muted" style="font-size:14px">Masukkan hari pertama haid terakhir (HPHT) sebelum hamil.</p>
+          <div class="stack">
+            <div class="field"><label for="hplLmp">Hari Pertama Haid Terakhir</label><input class="input" type="date" id="hplLmp" name="lmp" required><span class="error-text">Mohon isi tanggal HPHT</span></div>
+            <div class="field"><label for="hplCycle">Panjang siklus haid</label><select class="select" id="hplCycle" name="cycle"><option value="26">26 hari</option><option value="28" selected>28 hari (umum)</option><option value="30">30 hari</option><option value="32">32 hari</option><option value="35">35 hari</option></select></div>
+            <button class="btn btn-primary btn-block fx-shine" type="submit">Hitung HPL</button>
+          </div>
+        </form>
+        <div id="hplOut"><div class="hpl-empty"><i class="fa-solid fa-baby"></i>Perkiraan hari lahir dan usia kehamilan akan tampil di sini.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kalkulator -->
+  <section class="section section-alt" id="kalkulator" style="scroll-margin-top:90px" data-sec="kalkulator">
+    <div class="container">
+      <div class="tool-layout">
+        <form class="tool-panel" id="calcForm">
+          <span class="eyebrow">Untuk Pasangan yang Merencanakan</span><h3 style="margin-top:12px">Kalkulator Masa Subur &amp; Ovulasi</h3>
+          <p class="muted" style="font-size:14px">Masukkan data siklus Bunda untuk melihat kalender masa subur.</p>
+          <div class="stack">
+            <div class="field"><label for="lmp">Hari Pertama Haid Terakhir (HPHT)</label><input class="input" type="date" id="lmp" name="lmp" required></div>
+            <div class="field"><label>Rata-rata panjang siklus</label>
+              <div class="range-row"><input type="range" name="cycle" min="21" max="40" value="28"><span class="range-val" id="cycleVal">28 hari</span></div>
+              <span class="hint">Normal: 21–35 hari. Hitung dari hari pertama haid ke hari pertama haid berikutnya.</span></div>
+            <div class="field"><label>Fase luteal <span class="muted" style="font-weight:500">(opsional)</span></label>
+              <div class="range-row"><input type="range" name="luteal" min="10" max="16" value="14"><span class="range-val" id="lutealVal">14 hari</span></div>
+              <span class="hint">Biarkan 14 hari jika tidak tahu.</span></div>
+            <button class="btn btn-primary btn-block" type="submit">Hitung Masa Subur</button>
+          </div>
+        </form>
+        <div class="tool-panel" id="calcOut">
+          <div class="empty-state"><i class="ico fa-regular fa-calendar"></i>Hasil kalender akan tampil di sini.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kuis -->
+  <section class="section" id="kuis" style="scroll-margin-top:90px" data-sec="kuis">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Kuis Skrining Program Hamil</span><h2 class="l-title-md">Potensi kesuburan berdua <span class="script">dalam 1 menit</span></h2><p>Jawab 5 pertanyaan singkat dan dapatkan rekomendasi langkah awal yang dipersonalisasi.</p></div>
+      <div class="quiz" id="quizRoot"></div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/lux.js"></script>
+  <script src="assets/js/v6.js"></script>
+</body>
+</html>
